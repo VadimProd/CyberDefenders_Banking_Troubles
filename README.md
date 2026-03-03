@@ -78,6 +78,7 @@ Banking_troubles/
 - **scripts/** – Python scripts used for analysis:  
   - `js_xor_decoder.py` – Script for decoding obfuscated JavaScript from malware samples.  
   - `virustotal_lookup.py` – Script for checking file hashes against VirusTotal.
+  - `get_shellcode.py` - Script for converting shellcode-bytes to binary file (.bin).
 - `README.md` - README.md file.
 
 ---
