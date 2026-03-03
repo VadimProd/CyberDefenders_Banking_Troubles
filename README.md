@@ -12,7 +12,9 @@ All analysis, reconstruction and documentation were performed independently as p
 ## Scenario
 
 Company X has contacted you to perform forensics work on a recent incident that occurred. One of their employees had received an e-mail from a co-worker that pointed to a PDF file. Upon opening, the employee did not notice anything; however, they recently had unusual activity in their bank account.
+
 The initial theory is that a user received an e-mail, containing an URL leading to a forged PDF document. Opening that document in Acrobat Reader triggers a malicious Javascript that initiates a sequence of actions to take over the victim's system.
+
 Company X was able to obtain a memory image of the employee's virtual machine upon suspected infection and asked you as a security blue team analyst to analyze the virtual memory and provide answers to the questions.
 
 ---
@@ -74,11 +76,11 @@ Company X was able to obtain a memory image of the employee's virtual machine up
 Banking_troubles/
 │
 ├── README.md
-├── report/
-│   └── malicious-pdf-memory-forensics-report.pdf
-├── scripts/
-│   ├── js_xor_decoder.py
-│   └── virustotal_lookup.py
+├── report
+│   └── malicious-pdf-memory-forensics-report.docx
+└── scripts
+    ├── js_xor_decoder.py
+    └── virustotal_lookup.py
 
 ---
 
