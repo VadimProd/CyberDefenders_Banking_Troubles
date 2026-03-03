@@ -74,13 +74,11 @@ Company X was able to obtain a memory image of the employee's virtual machine up
 ## Repository Structure
 
 Banking_troubles/
-│
-├── README.md
-├── report
-│   └── malicious-pdf-memory-forensics-report.docx
-└── scripts
-    ├── js_xor_decoder.py
-    └── virustotal_lookup.py
+- **report/** – Contains the detailed lab report in PDF format, analyzing the malware's behavior and memory artifacts.  
+- **scripts/** – Python scripts used for analysis:  
+  - `js_xor_decoder.py` – Script for decoding obfuscated JavaScript from malware samples.  
+  - `virustotal_lookup.py` – Script for checking file hashes against VirusTotal.
+- `README.md` - README.md file.
 
 ---
 
