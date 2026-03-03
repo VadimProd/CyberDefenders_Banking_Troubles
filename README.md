@@ -74,6 +74,7 @@ Company X was able to obtain a memory image of the employee's virtual machine up
 ## Repository Structure
 
 Banking_troubles/
+- **vol_outputs/** – Contains some vol.py outputs.
 - **report/** – Contains the detailed lab report in PDF format, analyzing the malware's behavior and memory artifacts.  
 - **scripts/** – Python scripts used for analysis:  
   - `js_xor_decoder.py` – Script for decoding obfuscated JavaScript from malware samples.  
